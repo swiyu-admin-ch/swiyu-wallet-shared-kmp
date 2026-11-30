@@ -23,7 +23,7 @@ detekt = "2.0.0-alpha.6"
 # module versions
 backup = "0.1.0"
 consistency = "0.4.0"
-dcql = "0.4.1"
+dcql = "0.4.2"
 proximity = "0.4.0"
 password-strength-estimator = "0.4.1"
 
@@ -33,6 +33,7 @@ kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-c
 kotlinx-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "kotlinx-datetime" }
 kotlinx-io-core = { module = "org.jetbrains.kotlinx:kotlinx-io-core", version.ref = "kotlinx-io" }
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
+kotlinx-serialization-json-io = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json-io", version.ref = "kotlinx-serialization" }
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
 kzip = { module = "de.jonasbroeckmann.kzip:kzip", version.ref = "kzip" }
 skie = { module = "co.touchlab.skie:configuration-annotations", version.ref = "skie" }

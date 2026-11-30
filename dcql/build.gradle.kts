@@ -20,6 +20,10 @@ kotlin {
             api(libs.kapun.util)
             api(libs.kotlinx.serialization.json)
         }
+        iosMain.dependencies {
+            implementation(libs.kotlinx.io.core)
+            implementation(libs.kotlinx.serialization.json.io)
+        }
     }
 }
 
