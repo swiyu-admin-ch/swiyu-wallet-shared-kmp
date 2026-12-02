@@ -21,12 +21,12 @@ as part of the electronic identity (e-ID) project.
 
 ## Overview
 
-This repository is part of the ecosystem developed for the future official Swiss e-ID.
-It provides the shared Kotlin Multiplatform (KMP) libraries consumed by the swiyu wallet on both iOS and Android, offering a single, versioned home for the shared code and a stable API surface for the platform clients.
+This repository is part of the [swiyu ecosystem](https://swiyu.admin.ch/de/oekosystem) developed for the future official Swiss E-ID.
+It provides the shared Kotlin Multiplatform (KMP) libraries consumed by the swiyu Wallet on both iOS and Android, offering a single, versioned home for the shared code and a stable API surface for the platform clients.
 
 The goal of this repository is to engage with the community and collaborate on developing the Swiss ecosystem for e-ID and other credentials. We warmly encourage you to engage with us by creating an issue in the repository.
 
-For more information about the project please visit the [introduction into Public Beta](https://www.eid.admin.ch/en/public-beta-e). The technical documentation of the swiyu Public Beta Trust Infrastructure can be found [here](https://swiyu-admin-ch.github.io/).
+For more information about the project please refer to [the technical documentation](https://swiyu-admin-ch.github.io/). There you find an overview of all components, specifications, and standards of the swiyu Trust Infrastructure. You can find further community-related content in the [Open Source Community](https://github.com/swiyu-admin-ch/community) repository.
 
 ## Modules
 
@@ -100,7 +100,7 @@ For iOS, the `library` module produces the `BITSwiyuSharedKMP` XCFramework, whic
 
 ## Missing Features and Known Issues
 
-The swiyu Public Beta Trust Infrastructure was deliberately released at an early stage to enable future ecosystem participants. The [feature roadmap](https://github.com/orgs/swiyu-admin-ch/projects/1/views/7) shows the current discrepancies between Public Beta and the targeted productive Trust Infrastructure. There may still be minor bugs or security vulnerabilities in the test system. Repository-specific issues are tracked in the [issue tracker](https://github.com/admin-ch-ssi/PERA_swiyu_shared_kmp/issues).
+The swiyu Sandbox Trust Infrastructure was deliberately released at an early stage to enable future ecosystem participants. The [feature roadmap](https://github.com/orgs/swiyu-admin-ch/projects/1/views/7) shows the current discrepancies between the Sandbox and the targeted productive Trust Infrastructure. There may still be minor bugs or security vulnerabilities in the test system. Repository-specific issues are tracked in the [issue tracker](https://github.com/admin-ch-ssi/PERA_swiyu_shared_kmp/issues).
 
 ## Contributions and feedback
 
