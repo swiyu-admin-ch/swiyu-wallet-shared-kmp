@@ -6,7 +6,8 @@ kotlin = "2.4.10"
 toolchain-jdk = "21"
 
 android-ndk = "27.3.13750724"
-kapunsdk = "1.0.3"
+jose4j = "0.9.5"
+kapunsdk = "1.1.0"
 kzip = "2.0.0"
 kotlinx-coroutines = "1.11.0"
 kotlinx-datetime = "0.8.0"
@@ -22,13 +23,13 @@ detekt = "2.0.0-alpha.6"
 
 # module versions
 backup = "0.1.0"
-consistency = "0.4.0"
-dcql = "0.4.2"
+consistency = "0.5.0"
+dcql = "0.4.3"
 proximity = "0.4.0"
 password-strength-estimator = "0.4.1"
 
 [libraries]
-jose4j = { module = "org.bitbucket.b_c:jose4j", version = "0.9.5" }
+jose4j = { module = "org.bitbucket.b_c:jose4j", version.ref = "jose4j" }
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
 kotlinx-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "kotlinx-datetime" }
 kotlinx-io-core = { module = "org.jetbrains.kotlinx:kotlinx-io-core", version.ref = "kotlinx-io" }
@@ -49,6 +50,7 @@ mavenPublish-gradle-plugin = { module = "com.vanniktech:gradle-maven-publish-plu
 # Kapun SDK KMP libraries
 kapun-proximity = { module = "org.kapunsdk:kapun-proximity", version.ref = "kapunsdk" }
 kapun-dcql = { module = "org.kapunsdk:kapun-dcql", version.ref = "kapunsdk" }
+kapun-dcql-sdjwt = { module = "org.kapunsdk:kapun-dcql-sdjwt", version.ref = "kapunsdk" }
 kapun-presentation = { module = "org.kapunsdk:kapun-presentation", version.ref = "kapunsdk" }
 kapun-credentials = { module = "org.kapunsdk:kapun-credentials", version.ref = "kapunsdk" }
 kapun-util = { module = "org.kapunsdk:kapun-util", version.ref = "kapunsdk" }

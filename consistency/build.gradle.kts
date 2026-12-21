@@ -12,22 +12,13 @@ moduleVersion {
 }
 
 kotlin {
-    compilerOptions {
-        freeCompilerArgs.add("-Xexpect-actual-classes") // Opt-in for expect/actual classes
-        freeCompilerArgs.add("-XXLanguage:+WhenGuards") // Opt-in for when guards
-    }
-
     sourceSets {
         commonMain.dependencies {
-            // Kapun SDK KMP libraries
-            implementation(libs.kapun.credentials)
+            api(project(":dcql"))
+            implementation(libs.kapun.dcql.sdjwt)
             implementation(libs.kapun.crypto)
-            implementation(libs.kapun.util) // For Logger and Value
-            implementation(libs.kotlinx.coroutines.core)
-        }
-
-        commonTest.dependencies {
-            implementation(libs.kapun.crypto)
+            implementation(libs.kapun.util)
+            implementation(libs.kotlinx.serialization.json)
         }
     }
 }
