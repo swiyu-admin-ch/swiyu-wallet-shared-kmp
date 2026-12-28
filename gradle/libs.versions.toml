@@ -25,7 +25,7 @@ detekt = "2.0.0-alpha.6"
 backup = "0.1.0"
 consistency = "0.5.0"
 dcql = "0.4.3"
-proximity = "0.4.0"
+proximity = "0.5.0"
 password-strength-estimator = "0.4.1"
 
 [libraries]
